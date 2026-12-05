@@ -1,3 +1,5 @@
+"""Your Cat's Honest Review of You entry: writes one funny line, a cat's honest review of its human, to /output/entry.txt."""
+
 import os
 
 ENTRY = "Three stars: food's late, doors stay shut, laptop's a decent bed, 3 a.m. zoomies curfew is a disgrace."
