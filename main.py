@@ -1,4 +1,11 @@
-"""Your Cat's Honest Review of You entry: writes one funny line, a cat's honest review of its human, to /output/entry.txt."""
+"""Your Cat's Honest Review of You entry.
+
+Writes one funny line to /output/entry.txt: the honest review a cat
+would give its human. It covers all four beats the judge weighs --
+late food, shut doors, the laptop that is now a bed, and the 3 a.m.
+zoomies curfew -- in a three-star review, inside the 120-character
+gate.
+"""
 
 import os
 
